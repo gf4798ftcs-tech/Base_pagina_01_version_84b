@@ -1,0 +1,17 @@
+MI CUADERNO DE CROCHÉ · VERSIÓN 68
+
+Al abrir esta versión por primera vez se crea un proyecto vacío. Si ya hay
+otro con el mismo nombre, se añade un número para distinguirlos.
+
+• Termina el anillo mágico y escribe la cantidad de la vuelta 1.
+• A partir de la vuelta 2, elige Aumentos, Disminuciones o Mantener punto.
+  Los aumentos y disminuciones toman la primera vuelta como referencia,
+  dentro de lo que permita la base. Puedes editar la cantidad directamente.
+• Al terminar una vuelta sencilla se conserva la operación. Si la cantidad
+  fue manual, se vuelve a calcular la propuesta para la vuelta siguiente.
+• Pulsa el ＋ junto a Cantidad para abrir Combinar puntos. El verde identifica
+  el paso activo. Añadir paso y Añadir grupo funcionan como en la versión 67.
+• En una secuencia, Cantidad muestra el total. Tócala o pulsa ＋ para editar.
+• Para cargar el hocico abre ＋ → Más opciones → Crear pieza «Hocico».
+• Los proyectos se guardan en el navegador. Utiliza el mismo navegador y la
+  misma dirección de la aplicación para mantener el acceso a tus proyectos.

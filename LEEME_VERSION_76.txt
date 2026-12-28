@@ -1,0 +1,21 @@
+Mi cuaderno de croché · Versión 76
+
+En Combinar puntos, cada paso muestra el color junto a Operación.
+El primer paso usa el color de la pantalla principal. Si cambias el color,
+los pasos siguientes lo mantienen hasta el siguiente cambio, incluso entre
+grupos. Elige «Seguir» para recuperar el color heredado.
+
+Ejemplo de la vuelta 3
+Cuando tengas 8 puntos de base, abre Combinar puntos y pulsa
+«Cargar ejemplo · 8 → 12 puntos». Revisa los pasos y pulsa Aplicar.
+Marca la cadeneta y los puntos con +. En el cierre puedes pulsar Cerrar con pd.
+Si ya has marcado la cadeneta de subida, el ejemplo no vuelve a añadirla.
+
+Blanco: 1 cad, (pb, aum) × 2, pb. Se obtienen 7 puntos.
+Marrón claro: 1 aum. Son los puntos 8 y 9.
+Blanco: pb, aum y cierre deslizado. Se llega a 12 puntos.
+
+En fórmula rápida, ((pb, aum) × 2, pb) equivale a (pb, aum) × 2, pb.
+Para introducir la vuelta completa sin colores, escribe
+1 cad, (pb, aum) × 2, pb, aum, pb, aum, cierre
+y pulsa Cargar pasos. Ajusta los colores antes de aplicar.

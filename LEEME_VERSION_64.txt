@@ -1,0 +1,42 @@
+MI CUADERNO DE CROCHÉ · VERSIÓN 64
+Abre index.html en la carpeta principal Base_pagina_01.
+
+1. Piezas
+Pulsa «Piezas» sobre el contador. Pon nombre a la pieza actual y guárdalo.
+Para crear dos orejas, escribe «Oreja» y elige 2 unidades. Se abre la primera.
+Vuelve a Piezas para pasar de una a otra. El historial corresponde a la pieza activa.
+
+2. Inicio y filas parciales
+Termina el anillo mágico en la vuelta 0. En la primera vuelta elige el tipo
+de punto y escribe el total de puntos tejidos. También puedes combinar pasos
+desde el inicio con el botón ＋ situado junto a Cantidad.
+En una primera vuelta con base 0, indica manualmente las repeticiones.
+Para trabajar una parte de una vuelta de 60 puntos, abre ＋, escribe 10 en
+«Base a trabajar» y deja solo un paso de 10 puntos altos con Mantener punto.
+Repite el grupo una vez. La siguiente fila parte de 10. Cinco disminuciones
+dan 5. Una disminución, un punto normal y otra disminución dan 3.
+
+3. Combinar puntos
+En un grupo, coloca los pasos en el orden de tejido. Cantidad indica cuántas
+veces se hace la operación. Para 3 puntos en la misma base, elige Aumento
+triple y cantidad 1. Para 3 aumentos normales, elige Aumento y cantidad 3.
+En una operación personalizada, el segundo número indica el tamaño de cada
+aumento o disminución. Solo un grupo puede repetir automáticamente.
+«Añadir paso» amplía un grupo. «Añadir grupo» permite repetir solo una parte.
+«Copiar última secuencia» recupera la última combinación terminada de esa pieza.
+
+4. Hilo y guía
+Con 42 puntos de base, configura un grupo de cinco pasos de punto bajo.
+Elige Mantener punto en cada uno y asigna los hilos en este orden.
+16 naranja · 3 blanco · 4 naranja · 3 blanco · 16 naranja.
+Elige una repetición. Pulsa Usar secuencia. El 17 será blanco y el 20 naranja.
+El color del hilo aparece en su casilla. Las cifras verdes corresponden a
+puntos normales, las rojas a aumentos y las azules a disminuciones.
+Antes de empezar se muestra el primer paso. Cada toque en ＋ marca lo que
+acabas de hacer. El botón − retrocede. Toca la guía para leer la fórmula.
+
+5. Pasos que no suman
+Marca cada cadeneta de subida, cierre y punto que saltas con ＋. Avanza la guía
+sin sumar puntos al tejido. Para contar un punto deslizado, elígelo como tipo
+de punto con Mantener punto. Una cadeneta contabilizable sí suma.
+Para evitar duplicar pasos, registra la subida en la secuencia o por separado.

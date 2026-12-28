@@ -1,0 +1,7 @@
+Mi cuaderno de croché · Versión 72
+
+Al iniciar una pieza, pulsa Anillo mágico una vez o Cadeneta tantas veces como cadenetas hayas hecho. El botón elegido se marca en verde. Puedes cambiar de base sin borrar los puntos. Para quitar la selección del anillo, vuelve a pulsarlo.
+
+Elige el tipo de punto e introduce la cantidad. La primera vuelta empieza directamente. La fórmula se actualiza al escribir. Marca los puntos con + y termina la vuelta como siempre.
+
+La preparación queda en la fórmula y no suma puntos ni vueltas. Desde la segunda vuelta, el selector recupera su anchura habitual.

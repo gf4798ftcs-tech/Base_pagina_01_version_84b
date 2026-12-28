@@ -1,0 +1,9 @@
+Mi cuaderno de croché · Versión 74
+
+En la primera vuelta, Anillo mágico y Cadeneta pueden quedar activos a la vez. Ejemplo con ocho puntos bajos dentro del anillo y una cadeneta de subida: 1 cad, 8 pb en AM.
+
+Desde la vuelta 2, Cerrar con pd añade el cierre a la fórmula sin sumar puntos. Vuelve a tocarlo para quitarlo. Si la secuencia ya prevé el cierre, pulsa el botón al llegar a ese paso.
+
+Guardar queda junto a Terminar vuelta y conserva el progreso. Terminar proyecto queda junto al historial y mantiene su confirmación.
+
+Para corregir una vuelta, toca su fila en Historial de vueltas. Revisa la fórmula y los puntos de base. Si eliges Rehacer desde aquí, la vuelta seleccionada vuelve al contador con su fórmula editable y cero puntos marcados. Se quitan del historial esa vuelta y las siguientes de la pieza activa. Se descarta el avance actual y se cancela la repetición programada. Cancelar conserva el trabajo.

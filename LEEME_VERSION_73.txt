@@ -1,0 +1,5 @@
+Mi cuaderno de croché · Versión 73
+
+Cadeneta y Anillo mágico permanecen junto al tipo de punto en todas las vueltas.
+Cada toque en Cadeneta añade una cadeneta de preparación a la fórmula sin sumar puntos. Si el siguiente paso de una secuencia ya es una cadeneta, el botón marca esa cadeneta según el patrón.
+El botón Anillo mágico permite marcar o desmarcar el anillo en la vuelta actual.

@@ -1,0 +1,14 @@
+Mi cuaderno de croché · Versión 79
+Base de trabajo: versión 77.
+
+Combinar puntos conserva tipo de punto, cantidad, operación, color y las repeticiones por grupo. El paso en edición aparece en verde. Para revisar otro paso, toca su resumen o su abreviatura en la fórmula inferior.
+
+Al añadir un grupo se pliegan los anteriores. Pulsa el título de un grupo para abrirlo o cerrarlo. El total de grupo indica lo que aporta a la vuelta. El acumulado incluye los grupos anteriores.
+
+Prueba con la vuelta 3 de las orejas
+Con 8 puntos de base y el color blanco, marca una cadeneta y abre Combinar puntos.
+Grupo 1 · 1 pb y 1 aumento blancos, ×2. Acumulado 6.
+Grupo 2 · 1 pb blanco y 1 aumento marrón claro, ×1. Acumulado 9.
+Grupo 3 · 1 pb y 1 aumento blancos, ×1. Acumulado 12.
+
+Si falta el punto blanco, abre el aumento marrón del grupo 2, toca Insertar antes y deja el punto bajo con cantidad 1. Comprueba que sea blanco. Las inserciones pertenecen al grupo donde se realizan y se repiten con él.

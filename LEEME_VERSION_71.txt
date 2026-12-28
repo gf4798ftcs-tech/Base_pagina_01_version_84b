@@ -1,0 +1,13 @@
+Mi cuaderno de croché · Versión 71
+
+El contador vuelve a mostrar el número grande y centrado.
+Piezas y Repetir vuelta están separados.
+Tras aplicar una secuencia, Tipo de punto muestra el primer paso y después
+el punto marcado con + o −. El símbolo cambia con el nombre.
+
+Ejemplo con una cadeneta de subida y (2 pb, aum) × 2
+La cadeneta se marca sin sumar al total.
+1 y 2 · Punto bajo
+3 y 4 · Aumento
+5 y 6 · Punto bajo
+7 y 8 · Aumento

@@ -1,0 +1,10 @@
+MI CUADERNO DE CROCHÉ · VERSIÓN 69
+
+Pulsa ＋ junto a Cantidad para abrir Combinar puntos.
+Cada grupo nuevo empieza con 1 punto bajo y Mantener punto.
+Añadir paso propone 1 aumento de punto bajo (2 en 1).
+Puedes cambiar los tres campos. Al editar una secuencia guardada se mantienen sus valores.
+Cierra con × para volver sin aplicar los cambios.
+
+En el contador, Cadeneta y Anillo mágico empiezan en 1.
+Las opciones de varias cadenetas conservan la cantidad indicada en el nombre.

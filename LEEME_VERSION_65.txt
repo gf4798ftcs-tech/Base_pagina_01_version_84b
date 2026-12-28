@@ -1,0 +1,32 @@
+MI CUADERNO DE CROCHÉ · VERSIÓN 65
+
+PRUEBA DEL HOCICO
+En el contador, pulsa Operación → Secuencia → Crear pieza «Hocico».
+El botón ＋ junto a Cantidad abre el mismo editor. La prueba crea otra pieza
+en el proyecto actual. Pulsa Piezas para volver a la anterior.
+
+Marca con ＋ cada una de las 12 cadenetas de base. El contador central
+muestra 0 puntos tejidos y debajo verás cómo avanzas hasta 12/12 cad.
+Empieza en la segunda cadeneta desde el ganchillo. Teje 10 pb y luego 3 pb
+en la última cadeneta. Al alcanzar el punto 13, gira para seguir por el otro
+lado de la base. Haz 9 pb y un aumento. Tendrás 24 puntos. Marca con ＋ el
+cierre deslizado. El total seguirá en 24. Pulsa Terminar vuelta.
+
+La aplicación carga la siguiente vuelta. Marca también la cadeneta inicial
+y el cierre de cada vuelta. El hilo cambia a blanco en la cuarta.
+Los totales son 24, 30, 36, 42, 42, 42 y 36. Remata tras la séptima.
+Para salir de la pieza terminada pulsa Piezas.
+
+CREAR OTRA SECUENCIA
+En Operación → Secuencia puedes abrir Escribir fórmula rápida.
+Por ejemplo, con 30 puntos de base escribe lo siguiente.
+
+cad, pb, aum, 9 pb, (pb, aum) x 3, 9 pb, (pb, aum) x 2, cierre
+
+Pulsa Cargar pasos. Comprueba el total (36) y pulsa Usar secuencia.
+También puedes editar cada paso y el color antes de aplicarla.
+La entrada rápida interpreta abreviaturas y grupos sencillos, sin anidar.
+Escribe «aum triple» para 3 pb en una misma base y «3 aum» para tres
+aumentos normales. «pd» suma un punto y «cierre» no suma. Para una
+cadeneta que sí cuenta usa el editor por pasos. Evita repetir una preparación
+ya contada. Al tocar la fórmula se abre el texto completo.

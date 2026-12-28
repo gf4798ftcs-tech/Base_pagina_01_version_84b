@@ -1,0 +1,7 @@
+Mi cuaderno de croché · Versión 75
+
+Al elegir anillo mágico y una cadeneta, con cuatro puntos bajos, la fórmula muestra «4 pb en AM, 1 cad». Al marcar el cuarto punto, el botón cambia a «Cerrar con pd». El cierre no suma puntos. El anillo permanece en la fórmula y en el historial.
+
+La barra avanza por puntos y cambia de tono según el hilo. Al cambiar de color se actualiza la barra completa sin perder la cuenta. Para los hilos casi blancos se utiliza una base con un poco de sombra para distinguir los tramos.
+
+Historial de vueltas aparece en dos líneas con el icono más grande y el mismo fondo que Guardar y Terminar proyecto.

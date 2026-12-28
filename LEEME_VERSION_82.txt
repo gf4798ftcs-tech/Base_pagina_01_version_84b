@@ -1,0 +1,11 @@
+Mi cuaderno de croché · Versión 82
+
+El número conserva el tamaño y el color del hilo. El contorno fino pasa a grueso en aumentos y disminuciones.
+
+Para tejer dos orejas iguales
+1. En Mis piezas, crea Orejas con 2 unidades.
+2. Teje Orejas 1/2. Al completar la última vuelta, entra en Mis piezas y pulsa Finalizar pieza.
+3. Pulsa Crear siguiente para abrir Orejas 2/2. El contador empieza a cero en la primera vuelta.
+4. Marca los puntos y termina cada vuelta para cargar la siguiente con sus pasos y colores. Si la segunda pieza ya está empezada, ábrela para continuar sin perder el progreso.
+
+Al guardar, Mis proyectos muestra primero el proyecto en curso más reciente e indica la pieza activa. Los proyectos terminados quedan al final.

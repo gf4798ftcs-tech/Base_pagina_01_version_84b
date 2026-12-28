@@ -1,0 +1,23 @@
+MI CUADERNO DE CROCHÉ · VERSIÓN 70
+
+Duplicar paso
+Abre Combinar puntos con el ＋ junto a Cantidad. Pulsa Duplicar paso.
+Se inserta una copia justo debajo y queda resaltada en verde. Puedes
+editar la copia sin cambiar el original. Pulsa Aplicar para guardarla.
+
+Repetir vuelta
+Configura primero la vuelta. Pulsa Repetir vuelta junto a Piezas.
+La cantidad incluye la vuelta actual. Por ejemplo, al empezar la vuelta 5
+selecciona Mantener punto sobre 42 puntos y escribe 6 en Repetir vuelta.
+Verás Vueltas 5 a 10. Pulsa Aplicar y marca cada punto como siempre.
+Al terminar cada vuelta, pulsa Terminar vuelta y abrir la siguiente.
+El contador vuelve a cero en cada vuelta y el historial las guarda por separado.
+Para cancelar, toca el indicador de repetición y elige Dejar de repetir.
+
+Si repites aumentos o disminuciones se conserva la cantidad de operaciones
+y se recalcula el total en cada vuelta. Las secuencias deben encajar en la
+nueva base. La preparación y el hocico preprogramado siguen su propio flujo.
+
+Puntos restantes
+El contador muestra el avance y lo que queda. Por ejemplo, al marcar 18
+de 42 verás Quedan 24 puntos. El botón − corrige la cuenta al instante.

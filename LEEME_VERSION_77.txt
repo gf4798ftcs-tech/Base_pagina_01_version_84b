@@ -1,0 +1,21 @@
+Mi cuaderno de croché · Versión 77
+
+Cada grupo equivale a un paréntesis. Añade los pasos dentro y elige
+×1, ×2, ×3 o escribe otra cantidad en la casilla de la derecha.
+Auto calcula las repeticiones que caben en la base restante.
+Para continuar fuera del paréntesis, pulsa Añadir grupo.
+Si todavía faltan pasos para cubrir la base, completa los demás grupos
+antes de aplicar.
+
+Orejas · Vuelta 3 con 8 puntos de base
+Selecciona blanco y marca una cadeneta en la pantalla principal.
+Grupo 1 · 1 pb y 1 aumento en blanco. Pulsa ×2.
+Grupo 2 · 1 pb en blanco y 1 aumento en marrón claro. Deja ×1.
+Grupo 3 · 1 pb y 1 aumento en blanco. Deja ×1.
+Aplica, teje los 12 puntos y marca Cerrar con pd.
+
+Color
+Toca el color de un paso para ver los nombres y las muestras.
+Seguir conserva el color anterior. Otros muestra los colores elegidos
+desde la pantalla principal y guardados en este proyecto. Puedes volver
+a elegirlos aunque hayas cambiado de hilo.

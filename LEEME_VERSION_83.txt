@@ -1,0 +1,11 @@
+Mi cuaderno de croché · Versión 83
+
+El contador mantiene el color del hilo con un perfil negro fino.
+Un aumento de dos puntos dibuja medio círculo y después el círculo entero. Un aumento triple avanza por tercios. Una disminución se completa en un punto resultante.
+El verde claro de la fórmula indica los tramos terminados. Un paréntesis con repeticiones se marca al terminar la última. Al restar se actualizan las marcas.
+La barra de avance tiene un perfil marrón fino.
+
+En Mis piezas, crea varias unidades y finaliza la primera. Cada nueva unidad recupera las vueltas de la primera. Si ya está empezada, se conserva su progreso.
+Al terminar la última vuelta copiada, puedes añadir otra vuelta o guardar la pieza y abrir Mis piezas. Las vueltas añadidas a una copia no alteran la original.
+
+La vista 3D aparece al marcar puntos. Es un esquema de la pieza activa calculado a partir de vueltas circulares y colores. No simula tensión, relleno, bases ovaladas ni montaje.

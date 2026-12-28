@@ -1,0 +1,18 @@
+MI CUADERNO DE CROCHÉ · VERSIÓN 66
+
+Toca Operación y cantidad. En cada grupo nuevo verás un paso.
+Elige tipo de punto, cantidad y operación. Pulsa Aplicar para volver al contador.
+Si necesitas combinar instrucciones, pulsa Añadir paso antes de aplicar.
+Abre Repeticiones para elegir una cantidad fija o calcularla automáticamente.
+
+Prueba con 16 puntos de base
+1. Elige Punto bajo, cantidad 3 y Mantener punto.
+2. Pulsa Añadir paso.
+3. Elige Punto bajo, cantidad 1 y Aumento triple.
+4. Deja las repeticiones en Automáticas. Verás 4 repeticiones y 24 puntos.
+5. Pulsa Aplicar. Si vuelves a abrir el editor, verás los dos pasos guardados.
+
+El color del hilo se elige en el contador. La selección por paso está desactivada.
+En Más opciones tienes la base parcial, la fórmula rápida y la pieza Hocico.
+Para probar el hocico abre Operación y cantidad, Más opciones, Crear pieza «Hocico».
+Las instrucciones de versiones anteriores pueden mencionar botones que se han unificado.

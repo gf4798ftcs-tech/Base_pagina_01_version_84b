@@ -1,0 +1,12 @@
+Mi cuaderno de croché · Versión 84
+
+Base ovalada
+En la primera vuelta, marca las cadenetas de base y abre Combinar puntos con +. También puedes añadirlas como primer paso de la combinación, eligiendo Cadeneta de base.
+Introduce los puntos de los dos lados en orden. Activa «Tejer por ambos lados de la cadeneta» debajo de los grupos. Indica desde qué cadeneta empiezas, contando desde el ganchillo. Deja el giro en Auto o escribe el número de puntos tejidos antes de girar.
+Ejemplo con 5 cad desde la segunda. Introduce aum, 2 pb, aum, 4 pb. Gira al terminar el punto 6. El otro lado termina en el 10. Cierra con pd. El giro no añade puntos.
+La miniatura aproxima el óvalo y conserva la base al repetir la pieza. No simula la tensión ni las formas irregulares.
+
+Segunda vuelta del ejemplo
+1 cad, 2 aum, 2 pb, 3 aum, 2 pb, aum, cierre. Resultado de 16 puntos.
+Medio círculo en 1, 3, 7, 9, 11 y 15. Círculo completo en 2, 4, 8, 10, 12 y 16.
+Puntos bajos sin círculo en 5, 6, 13 y 14. La cadeneta de subida y el cierre no suman puntos.

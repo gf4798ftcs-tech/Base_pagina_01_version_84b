@@ -1,0 +1,10 @@
+Mi cuaderno de croché · Versión 81
+
+En Combinar puntos, Duplicar paso queda a la izquierda de En edición.
+Se han retirado Insertar antes e Insertar después.
+La vista previa muestra la fórmula sin muestras de color. Toca una abreviatura
+para abrir su paso. El botón Aplicar muestra el total de puntos.
+
+El número central toma el color del hilo del punto marcado. Los aumentos se
+muestran en tamaño mayor con borde negro. Los números de color claro tienen
+una sombra suave en los puntos normales para facilitar la lectura.
